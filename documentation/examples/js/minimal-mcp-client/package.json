@@ -1,0 +1,15 @@
+{
+  "name": "minimal-mcp-client",
+  "private": true,
+  "type": "module",
+  "version": "0.1.0",
+  "description": "Minimal MCP client-like example (connects to local stdio server).",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0"
+  },
+  "scripts": {
+    "start": "node ./src/client.js"
+  }
+}
+
